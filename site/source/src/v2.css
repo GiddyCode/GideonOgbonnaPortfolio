@@ -31,3 +31,16 @@
 
 /* Seven evenly aligned mobile / AI tools. */
 .hero-art>.tool-tray{display:flex;align-items:center;justify-content:center;gap:6px;padding:7px;width:max-content;max-width:none}.hero-art>.tool-tray>a{width:44px;height:44px;flex:0 0 44px}.hero-art>.tool-tray>a img{width:28px;height:28px}@media(max-width:500px){.hero-art>.tool-tray{gap:4px;padding:6px}.hero-art>.tool-tray>a{width:34px;height:36px;flex-basis:34px;border-radius:11px}.hero-art>.tool-tray>a img{width:24px;height:24px}}@media(max-width:360px){.hero-art>.tool-tray{gap:3px;padding:5px}.hero-art>.tool-tray>a{width:30px;height:34px;flex-basis:30px}.hero-art>.tool-tray>a img{width:22px;height:22px}}
+
+.project-art.briefly-art,.briefly-captures>div{background:#c8e3db}
+.briefly-art>div,.briefly-captures>div{display:flex;align-items:center;justify-content:center;gap:5%}
+.briefly-art>div{position:absolute;inset:0}
+.briefly-art img,.briefly-captures img{display:block;border-radius:5% / 2.23%;box-shadow:0 12px 32px #003a3226}
+.briefly-art img{width:30%;height:auto}
+.briefly-art img:first-child{transform:translateY(6%) rotate(-5deg)}
+.briefly-art img:last-child{transform:translateY(-6%) rotate(5deg)}
+.briefly-captures{margin:3rem auto;max-width:1100px}
+.briefly-captures>div{border-radius:24px;padding:5% 3%}
+.briefly-captures a{width:min(44%,320px)}
+.briefly-captures img{width:100%;height:auto}
+.briefly-captures figcaption{margin-top:1rem;line-height:1.5;text-align:center}
