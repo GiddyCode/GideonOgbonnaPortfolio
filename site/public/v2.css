@@ -44,3 +44,9 @@
 .briefly-captures a{width:min(44%,320px)}
 .briefly-captures img{width:100%;height:auto}
 .briefly-captures figcaption{margin-top:1rem;line-height:1.5;text-align:center}
+.briefly-captures>div{background:#d6e9dc;gap:3%}
+.briefly-captures a{width:30%}
+@media(max-width:700px){
+ .briefly-captures>div{overflow-x:auto;justify-content:flex-start;scroll-snap-type:x proximity}
+ .briefly-captures a{flex:0 0 77%;scroll-snap-align:center}
+}
