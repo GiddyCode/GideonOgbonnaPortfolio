@@ -50,3 +50,5 @@
  .briefly-captures>div{overflow-x:auto;justify-content:flex-start;scroll-snap-type:x proximity}
  .briefly-captures a{flex:0 0 77%;scroll-snap-align:center}
 }
+
+.project-art.eventpass,.eventpass.briefly-captures>div{background:#f6d8c4}
