@@ -52,3 +52,23 @@
 }
 
 .project-art.eventpass,.eventpass.briefly-captures>div{background:#f6d8c4}
+
+/* SplitWars — a three-view product story with a warm financial-utility palette. */
+.project-art.splitwars-art,.splitwars-captures>div{background:#e4f69a}
+.splitwars-art>div{gap:3%;padding:5% 4%}
+.splitwars-art img{width:28%;box-shadow:0 18px 38px #25351d26}
+.splitwars-art img:nth-child(2){transform:translateY(-5%)}
+.splitwars-art img:first-child{transform:translateY(5%) rotate(-4deg)}
+.splitwars-art img:last-child{transform:translateY(5%) rotate(4deg)}
+.splitwars-captures>div{background:#f8f6f1;gap:2%;padding:6% 4%}
+.splitwars-captures a{width:31%}
+.splitwars-captures img{border-radius:8% / 3.7%;box-shadow:0 18px 40px #26351f1f}
+.project-story code{padding:.12em .35em;background:var(--surface);border:1px solid var(--line);border-radius:5px;font-size:.9em;overflow-wrap:anywhere}
+.demo-placeholder{margin:30px 0;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.demo-placeholder .section-label{margin-top:0;color:var(--purple)}
+.demo-placeholder p{max-width:700px}
+@media(max-width:700px){
+ .splitwars-art>div{padding:7% 4%;gap:3%}
+ .splitwars-captures>div{background:#f8f6f1}
+ .splitwars-captures a{flex-basis:82%}
+}
